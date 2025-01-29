@@ -74,4 +74,4 @@ To check the authenticity and safety of the downloaded ISO file, you can use **G
 
 ---
 
-Continue with the next steps of the installation process in the following sections!
+Work in progress!
