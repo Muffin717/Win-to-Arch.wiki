@@ -70,7 +70,7 @@ To check the authenticity and safety of the downloaded ISO file, you can use **G
 
 7. Confirm the warnings about data loss and wait for the process to complete.
 8. Once done, you will see a green box labeled **"READY."**
-9. Congratulations! You have successfully created a bootable USB drive. You may now eject it if needed.
+9. You have now successfully created a bootable USB drive. You may now eject it if needed.
 
 ---
 
