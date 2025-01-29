@@ -1,4 +1,4 @@
-# Win-to-Arch: A Simple Guide to Switching from Windows to Arch Linux
+# Win-to-Arch: A Simple Guide for Migrating from Windows to Arch Linux
 
 ## Introduction
 
