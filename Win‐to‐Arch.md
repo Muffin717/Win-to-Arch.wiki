@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**Win-to-Arch** is a simple step-by-step guide, completely written by myself to help anyone who would like to switch from their Windows 10/11 system to an Arch Linux-based system while keeping the process as simple as possible without adding any unnecessary bloat to the operating system.
+**Win-to-Arch** is a simple step-by-step guide, completely written by myself to help anyone who would like to switch from their Windows 10/11 system to an Arch Linux-based system while keeping the process as simple as possible with basic applications that Windows has, without adding any extra bloat to the operating system.
 
 I believe the best way to do this is to share experience; therefore, this guide will be mostly based on my personal experience on this journey, tailored to fit anyone who is on the same path.
 
