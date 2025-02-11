@@ -1,10 +1,9 @@
 # Win-to-Arch: A Simple Guide for Migrating from Windows to Arch Linux
 
-<div style="border-left: 5px solid #007acc; padding: 10px; background-color: #f0f8ff; font-style: italic;">
-<strong>Özgürlükten doğan bunalımlar ne kadar büyük olursa olsun, hiçbir zaman fazla baskının sağladığı sahte güvenlikten daha tehlikeli değildir.</strong><br>
-— Mustafa Kemal Atatürk
-</div>
-
+| 📝 **Quote** |
+|--------------|
+| "No matter how great the crises arising from freedom, they are never more dangerous than the false security of too much repression." |
+| — Mustafa Kemal Atatürk |
 
 ## Introduction
 
