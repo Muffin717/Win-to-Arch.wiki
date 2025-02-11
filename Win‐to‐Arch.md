@@ -1,5 +1,11 @@
 # Win-to-Arch: A Simple Guide for Migrating from Windows to Arch Linux
 
+<div style="border-left: 5px solid #007acc; padding: 10px; background-color: #f0f8ff; font-style: italic;">
+<strong>Özgürlükten doğan bunalımlar ne kadar büyük olursa olsun, hiçbir zaman fazla baskının sağladığı sahte güvenlikten daha tehlikeli değildir.</strong><br>
+— Mustafa Kemal Atatürk
+</div>
+
+
 ## Introduction
 
 **Win-to-Arch** is a simple step-by-step guide, completely written by myself to help anyone who would like to switch from their Windows 10/11 system to an Arch Linux-based system while keeping the process as simple as possible without adding any unnecessary bloat to the operating system.
